@@ -30,15 +30,6 @@ Install the required library using:
 5. Enter the source language, text, and target language.
 6. View the translated output.
 
-## Project Structure
-
-```text
-Language-Translator/
-│
-├── langTranslator.ipynb
-└── README.md
-```
-
 ## Future Improvements
 - Add a graphical user interface (GUI).
 - Improve language input validation and error handling.
